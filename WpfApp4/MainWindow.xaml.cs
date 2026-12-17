@@ -32,12 +32,22 @@ namespace pizzarendeleswpf
         private void hozzaad(object sender, RoutedEventArgs e)
         {
             string tetel = "";
+            int ar = 0;
             if (m27.IsChecked == true)
+            {
                 tetel += "27 cm-es pizza";
+                ar += 2000;
+            }
             else if (m32.IsChecked == true)
+            {
                 tetel += "32 cm-es pizza";
+                ar += 3000;
+            }
             else if (m50.IsChecked == true)
+            {
                 tetel += "50 cm-es pizza";
+                ar += 5000;
+            }
             else
                 tetel += "Nincs kiválasztva pizza méret";
             tetel += "" + alap.Text + "alap,";
@@ -48,6 +58,12 @@ namespace pizzarendeleswpf
 
             dataGrid.ItemsSource = Pizzak;
             dataGrid.Items.Refresh();
+        }
+
+        private void RendelesLead(object sender, RoutedEventArgs e)
+        {
+            MessageBox.Show("Rendelés leadva!");
+            Pizzak.Clear();
         }
     }
 }

@@ -28,6 +28,11 @@
             <CheckBox x:Name="sajt" Content="ExtraSajt" Margin="5" Width="100"/>
             <Button Content="Hozzáadás" Width="100" Click="hozzaad"/>
         </StackPanel>
-        <DataGrid x:Name="dataGrid" Grid.Column="1" />
+        <StackPanel>
+            <DataGrid x:Name="datGrid" Height="700"/>
+            <Button Content="Rendelés leadása" Width="150" Margin="10" Click="RendelesLead"/>
+            <DataGrid x:Name="dataGrid" Grid.Column="1" />
+        </StackPanel>
+        
     </Grid>
 </Window>
